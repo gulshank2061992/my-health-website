@@ -11,9 +11,9 @@ export const colors = {
 export const affiliateLink = "YOUR_AFFILIATE_LINK_HERE";
 
 export const affiliateProductLinks = {
-  "venus-factor": "https://01fe34-7d3bq3y5qfjzo9x8lb9.hop.clickbank.net",
-  "java-burn": "https://de5469yf56dxcl2hbnc6wbsl41.hop.clickbank.net",
-  "liv-pure": "https://d7ed7c1c40l00tbawnzg5d5xe4.hop.clickbank.net"
+  "venus-factor": "https://877f80xhczbx9tfso94q0l9uek.hop.clickbank.net",
+  "java-burn": "https://808a939bcyf15k0eegh28foxfd.hop.clickbank.net",
+  "liv-pure": "https://0775c1yihzm15m38siqtwd5v0w.hop.clickbank.net"
 } as const;
 
 export function getAffiliateProductLink(slug: string): string {
